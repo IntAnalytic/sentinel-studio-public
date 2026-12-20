@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "serial": 1,
+  "published_utc": "2026-12-18T00:00:00+00:00",
+  "engines": {
+    "claude-code": {
+      "inert_record_types": [
+        {
+          "type": "call-started",
+          "keys": ["input", "lastRowUuid", "name", "promptUuid", "sessionId", "timestamp", "toolUseId"],
+          "optional_keys": [],
+          "first_seen": "2.1.353",
+          "reviewed_utc": "2026-12-18",
+          "evidence": "37 records in 3 sessions on 2026-12-18; every toolUseId is on an assistant tool_use block",
+          "claim": "restates a tool call the assistant record already carries"
+        }
+      ],
+      "reviewed_kinds": {}
+    },
+    "codex": {
+      "reviewed_kinds": {}
+    },
+    "antigravity": {
+      "reviewed_kinds": {}
+    }
+  },
+  "revoked": []
+}
